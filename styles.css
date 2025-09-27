@@ -1,0 +1,60 @@
+/* ===== Dark-only ===== */
+.app-dark { background:#000; color:#fff; }
+.app-dark .card-dark { background:#111 !important; border:none; box-shadow:0 0 20px rgba(0,0,0,.6); }
+.app-dark #game, .app-dark #typingArea { background:#000 !important; border:none !important; }
+
+#confetti{ z-index:1080; }
+
+/* ===== Statistik ===== */
+.app-dark .stat-box{
+  font-size:1.7rem; font-weight:700;
+  transition:transform .15s ease, color .15s ease;
+  cursor:default;
+}
+.app-dark .stat-box .value{ color:#fff !important; }
+.app-dark .stat-box:hover{ transform:scale(1.1); }
+.app-dark .stat-box:hover .value{ color:#0d6efd !important; }
+
+/* ===== Countdown besar ===== */
+.app-dark .big-timer{
+  text-align:center;
+  font-size:2.4rem;
+  font-weight:800;
+  letter-spacing:.05em;
+  margin-bottom:.6rem;
+  color:#fff;
+  transition:color .15s ease, transform .15s ease;
+}
+.app-dark .big-timer.danger{ color:#ff4c4c; animation:pulse .9s ease-in-out infinite; }
+@keyframes pulse { 50%{ transform:scale(1.06); } }
+
+/* ===== Typing stream ===== */
+.app-dark .typing-stream{
+  font-size:1.4rem; line-height:2rem;
+  word-wrap:break-word; white-space:pre-wrap;
+  max-height:200px; overflow-y:auto;
+}
+/* default putih */
+.app-dark .typing-stream span{ color:#fff !important; }
+/* highlight */
+.app-dark .typing-stream .c-ok{  color:#00ff7f !important; }
+.app-dark .typing-stream .c-bad{ color:#ff4c4c !important; text-decoration:underline; }
+.app-dark .typing-stream .c-cur{ color:#fff !important; position:relative; }
+/* caret */
+.app-dark .typing-stream .c-cur::after{
+  content:""; position:absolute; left:0; right:0; bottom:-3px;
+  height:2px; background:#ffc107; animation:blink 1s step-end infinite;
+}
+@keyframes blink{ 50%{ opacity:0 } }
+
+/* ===== CTA ===== */
+.app-dark #startBtn, .app-dark #resetBtn{
+  border:none; transition:transform .1s ease, filter .15s ease;
+}
+.app-dark #startBtn:hover, .app-dark #resetBtn:hover{
+  transform:scale(1.03); filter:brightness(1.1);
+}
+.app-dark #startBtn:active, .app-dark #resetBtn:active{ transform:scale(0.98); }
+
+/* ===== Modal dark ===== */
+.app-dark .modal-content{ background:#000; color:#fff; border:none; }
